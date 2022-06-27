@@ -10,7 +10,8 @@ for(const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
 console.log(map)
 
 function getText(heading) {
-  return heading.innerText.replace(/\n/g, '')
+  const labelledby = heading.getAttribute('aria-labelledby')
+  return heading.innerText.replace(/\n/g, '') || heading.getAttribute('aria-label') || (labelledby && document.getElementById(labelledby))
 }
 
 function screenaderVisible(element) {
