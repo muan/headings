@@ -11,7 +11,7 @@ console.log(map)
 
 function getText(heading) {
   const labelledby = heading.getAttribute('aria-labelledby')
-  return heading.innerText.replace(/\n/g, '') || heading.getAttribute('aria-label') || (labelledby && document.getElementById(labelledby))
+  return heading.getAttribute('aria-label') || (labelledby && document.getElementById(labelledby)) || heading.innerText.replace(/\n/g, '')
 }
 
 function screenaderVisible(element) {
