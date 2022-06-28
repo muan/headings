@@ -5,7 +5,7 @@ Bookmarklet for generating heading structure.
 Create a bookmark with the following:
 
 ```js
-javascript:%20void%20function()%7Blet%20t=%22%22;for(const%20n%20of%20document.querySelectorAll(%22h1,%20h2,%20h3,%20h4,%20h5,%20h6%22))%7Bconst%20o=e(n);if(!n.closest('%5Baria-hidden=%22%22%5D,%20%5Baria-hidden=%22true%22%5D')&&(n.offsetHeight%3E0%7C%7Cn.offsetWidth)&&o)%7Bconst%20e=parseInt(n.tagName.match(/%5Cd/)%5B0%5D);t+=new%20Array(2*(e-1)).fill(%22-%22).join(%22%22)+n.tagName.toLowerCase()+%22:%20%22+o+%22%5Cn%22%7D%7Dfunction%20e(t)%7Bconst%20n=t.getAttribute(%22aria-labelledby%22);return(t.getAttribute(%22aria-label%22)%7C%7Cn&&document.getElementById(n)%7C%7Cfunction(t)%7Blet%20n=%22%22;for(const%20o%20of%20t.childNodes)n+=o%20instanceof%20HTMLElement?e(o):o.textContent%7C%7C%22%22;return%20n%7D(t)).trim()%7Dconsole.log(t);%7D()
+javascript:%20void%20function()%7Blet%20t=%22%22;for(const%20n%20of%20document.querySelectorAll(%22h1,%20h2,%20h3,%20h4,%20h5,%20h6%22))%7Bconst%20o=e(n);if(!n.closest('%5Baria-hidden=%22%22%5D,%20%5Baria-hidden=%22true%22%5D')&&(n.offsetHeight%3E0%7C%7Cn.offsetWidth)&&o)%7Bconst%20e=parseInt(n.tagName.match(/%5Cd/)%5B0%5D);t+=new%20Array(2*(e-1)).fill(%22-%22).join(%22%22)+n.tagName.toLowerCase()+%22:%20%22+o+%22%5Cn%22%7D%7Dfunction%20e(t)%7Bconst%20n=t.getAttribute(%22aria-labelledby%22);return(t.getAttribute(%22alt%22)%7C%7Ct.getAttribute(%22aria-label%22)%7C%7Cn&&document.getElementById(n)%7C%7Cfunction(t)%7Blet%20n=%22%22;for(const%20o%20of%20t.childNodes)n+=o%20instanceof%20HTMLElement?e(o):o.textContent%7C%7C%22%22;return%20n%7D(t)).trim()%7Dconsole.log(t);%7D()
 ```
 
 View source in [`index.js`](/index.js).

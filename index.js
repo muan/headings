@@ -11,7 +11,7 @@ console.log(map)
 
 function getAccesibleName(element) {
   const labelledby = element.getAttribute('aria-labelledby')
-  const name = element.getAttribute('aria-label') || (labelledby && document.getElementById(labelledby)) || getText(element)
+  const name = element.getAttribute('alt') || element.getAttribute('aria-label') || (labelledby && document.getElementById(labelledby)) || getText(element)
   return name.trim()
 }
 
