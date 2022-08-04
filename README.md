@@ -10,17 +10,18 @@ javascript:%20void%20function()%7Blet%20t=%22%22;for(const%20n%20of%20document.q
 
 Source available in [`index.js`](/index.js).
 
-The heading outline will be printed out in console like this:
+The heading outline will be printed out in console like this (for [this pull request](https://github.com/github/text-expander-element/pull/3)):
 
 ```
-h1: github/text-expander-element
 h1: Fix example in Chrome #3
 --h2: Conversation
-----h3: muan commented on Jul 22 • edited
+----h3: muan commented on Jul 22, 2019 • edited 
 ----h3: koddsson left a comment
-----h3: haacked commented on Jul 22 • edited
-----h3: muan commented on Jul 22
-----h3: haacked commented on Jul 22
+----h3: haacked commented on Jul 23, 2019 • edited 
+----h3: muan commented on Jul 23, 2019
+----h3: haacked commented on Jul 23, 2019
+--h2: Footer
+----h3: Footer navigation
 ```
 
 ## Why
@@ -39,9 +40,24 @@ Source: [WebAIM: Screen Reader User Survey #8 Results](https://webaim.org/projec
 
 See [WebAIM: Semantic Structure](https://webaim.org/techniques/semanticstructure/#contentstructure).
 
-### Outline algorithm?
+### Section based outline algorithm?
 
-[Outline algorithm](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines) is [not implemented anywhere](https://github.com/whatwg/html/issues/83). 
+~~[Section based outline algorithm](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML_sections_and_outlines) is [not implemented anywhere](https://github.com/whatwg/html/issues/83).~~ [Not a thing before, not a thing now.](https://github.com/whatwg/html/pull/7829).
+
+## Alternative
+
+[The Nu Html Checker](https://validator.w3.org/nu/) has an outline option, which shows the outline of https://muan.co as the following:
+
+<img width="184" alt="Heading-level outline h1 Mu-An Chiou, h2 Photos, h2 Posts, h2 Notes, Structural outline, Mu-An Chiou, (indent) Photos (indent) Posts  (indent) Notes" src="https://user-images.githubusercontent.com/1153134/182740967-ef54089e-8c64-452b-8a02-0bcd5da62086.png">
+
+This bookmarklet generates a matching outline:
+
+```
+h1: Mu-An Chiou
+--h2: Photos
+--h2: Posts
+--h2: Notes
+```
 
 ## Development
 
