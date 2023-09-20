@@ -1,6 +1,6 @@
 {
   "name": "headings",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bookmarklet for generating heading structure",
   "main": "index.js",
   "type": "module",
