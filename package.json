@@ -11,9 +11,9 @@
     "type": "git",
     "url": "git+https://github.com/muan/headings.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["bookmarklet", "headings", "accessibility"],
+  "author": "Mu-An Chiou <hi@muan.co>",
+  "license": "CC0-1.0",
   "bugs": {
     "url": "https://github.com/muan/headings/issues"
   },
