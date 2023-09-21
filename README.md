@@ -1,6 +1,6 @@
 # Headings
 
-Bookmarklet for generating heading outline on random web pages.
+Bookmarklet for generating heading outline on random web pages. You might be interested in [the `headinglevelstart` proposal](https://github.com/whatwg/html/issues/5033).
 
 [Drag the bookmarklet into your bookmark bar from this page](https://muan.github.io/headings/), or alternatively, create a bookmark with the following:
 
